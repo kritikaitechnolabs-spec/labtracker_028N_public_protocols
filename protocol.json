@@ -1,0 +1,1804 @@
+{
+  "references": [
+    {
+      "id": 1783402276153,
+      "link": "https://www.figma.com/design/PjuneLpO7z1KREx13GIxFq/Lab-Trackr?node-id=671-766&t=LM2OVJMU1clyrjCN-0",
+      "title": "Mechanisms of NRAS Palmitoylation in Cancer Cells",
+      "addedBy": "Sarah",
+      "authors": "A. Scientist, B. Researcher, C. Expert",
+      "pubDate": "2026-07-01",
+      "pubMedId": "34567890",
+      "publisher": "Nature Cell Biology",
+      "isDownloadable": true
+    },
+    {
+      "id": 1783403719596,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/34234567/",
+      "title": "Intravenous Administration via the Lateral Tail Vein in Mice",
+      "addedBy": "Kritika Kamboj",
+      "authors": "R. Brown, T. Wilson",
+      "pubDate": "2021-07-22",
+      "pubMedId": "34234567",
+      "publisher": "Laboratory Animal Science",
+      "isDownloadable": true
+    },
+    {
+      "id": 1783403772617,
+      "link": "https://www.ncbi.nlm.nih.gov/books/NBK54050/",
+      "title": "Guidelines for the Care and Use of Laboratory Animals (8th Edition)",
+      "addedBy": "",
+      "authors": "National Research Council",
+      "pubDate": "2011-12-01",
+      "pubMedId": "",
+      "publisher": "National Academies Press",
+      "isDownloadable": false
+    },
+    {
+      "id": 1783403822901,
+      "link": "https://pubmed.ncbi.nlm.nih.gov/35246781/",
+      "title": "Tail Vein Injection in Laboratory Mice: Best Practices and Troubleshooting",
+      "addedBy": "Kritika Kamboj",
+      "authors": "J. Doe, M. Smith",
+      "pubDate": "2022-03-15",
+      "pubMedId": "35246781",
+      "publisher": "Journal of Visualized Experiments (JoVE)",
+      "isDownloadable": true
+    }
+  ],
+  "editor_content": {
+    "type": "doc",
+    "content": [
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 1,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Descriptionghghmn",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Standard Operating Procedure (SOP) for intravenous administration of D-Glucose via the lateral tail vein in adult C57BL/6 mice for metabolic and pharmacokinetic studies.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 1,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Objective",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "To administer sterile D-Glucose solution intravenously while minimizing animal stress and ensuring accurate dosing.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 1,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Materials / Reagents",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "reagentBlock",
+        "attrs": {
+          "unit": "mL",
+          "vendor": "Thermo Fisher",
+          "quantity": 20,
+          "reagentId": "local-reagent-1783402960022",
+          "reagentName": "Sterile PBS"
+        }
+      },
+      {
+        "type": "reagentBlock",
+        "attrs": {
+          "unit": "µL",
+          "vendor": "Merck",
+          "quantity": 100,
+          "reagentId": "local-reagent-1783403017271",
+          "reagentName": "70% Ethanol"
+        }
+      },
+      {
+        "type": "reagentBlock",
+        "attrs": {
+          "unit": "mL",
+          "vendor": "Sigma",
+          "quantity": 5,
+          "reagentId": "local-reagent-1783403066559",
+          "reagentName": "DMEM High Glucose"
+        }
+      },
+      {
+        "type": "reagentBlock",
+        "attrs": {
+          "unit": "µL",
+          "vendor": "Sigma",
+          "quantity": 100,
+          "reagentId": "local-reagent-1783403089048",
+          "reagentName": "Heparin Sodium"
+        }
+      },
+      {
+        "type": "reagentBlock",
+        "attrs": {
+          "unit": "mL",
+          "vendor": "Baxter",
+          "quantity": 20,
+          "reagentId": "local-reagent-1783403107637",
+          "reagentName": "Sterile Saline"
+        }
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 1,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Equipment",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        }
+      },
+      {
+        "type": "bulletList",
+        "content": [
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Heating pad",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Mouse restrainer",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "1 mL insulin syringe (29G)",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Digital weighing balance",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Sterile gauze",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Biohazard waste container",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 1,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Sample",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "sampleBlock",
+        "attrs": {
+          "unit": "mL",
+          "aliquots": [
+            {
+              "unit": "mL",
+              "aliquot": 1,
+              "quantity": 1
+            },
+            {
+              "unit": "mL",
+              "aliquot": 2,
+              "quantity": 1
+            },
+            {
+              "unit": "mL",
+              "aliquot": 3,
+              "quantity": 1
+            },
+            {
+              "unit": "mL",
+              "aliquot": 4,
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "sampleId": "local-sample-1783403965394",
+          "sampleName": "Blood",
+          "numAliquots": 4
+        }
+      },
+      {
+        "type": "sampleBlock",
+        "attrs": {
+          "unit": "mL",
+          "aliquots": [
+            {
+              "unit": "mL",
+              "aliquot": 1,
+              "quantity": 3
+            },
+            {
+              "unit": "mL",
+              "aliquot": 2,
+              "quantity": 3
+            },
+            {
+              "unit": "mL",
+              "aliquot": 3,
+              "quantity": 3
+            },
+            {
+              "unit": "mL",
+              "aliquot": 4,
+              "quantity": 3
+            }
+          ],
+          "quantity": 3,
+          "sampleId": "local-sample-1783404011097",
+          "sampleName": "Plasma",
+          "numAliquots": 4
+        }
+      },
+      {
+        "type": "sampleBlock",
+        "attrs": {
+          "unit": "mL",
+          "aliquots": [
+            {
+              "unit": "mL",
+              "aliquot": 1,
+              "quantity": 1
+            },
+            {
+              "unit": "mL",
+              "aliquot": 2,
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "sampleId": "local-sample-1783404038785",
+          "sampleName": "Serum",
+          "numAliquots": 2
+        }
+      },
+      {
+        "type": "sampleBlock",
+        "attrs": {
+          "unit": "mg",
+          "aliquots": [
+            {
+              "unit": "mg",
+              "aliquot": 1,
+              "quantity": 100
+            },
+            {
+              "unit": "mg",
+              "aliquot": 2,
+              "quantity": 100
+            },
+            {
+              "unit": "mg",
+              "aliquot": 3,
+              "quantity": 100
+            },
+            {
+              "unit": "mg",
+              "aliquot": 4,
+              "quantity": 100
+            },
+            {
+              "unit": "mg",
+              "aliquot": 5,
+              "quantity": 100
+            }
+          ],
+          "quantity": 100,
+          "sampleId": "local-sample-1783404191788",
+          "sampleName": "Liver Tissue",
+          "numAliquots": 5
+        }
+      },
+      {
+        "type": "sampleBlock",
+        "attrs": {
+          "unit": "mg",
+          "aliquots": [
+            {
+              "unit": "mg",
+              "aliquot": 1,
+              "quantity": 25
+            },
+            {
+              "unit": "mg",
+              "aliquot": 2,
+              "quantity": 25
+            }
+          ],
+          "quantity": 25,
+          "sampleId": "local-sample-1783404109457",
+          "sampleName": "Tail Tissue",
+          "numAliquots": 2
+        }
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 1,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Procedure",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 3,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Step 1 – Preparation",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Warm the mouse for ",
+            "type": "text"
+          },
+          {
+            "text": "5 minutes",
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ]
+          },
+          {
+            "text": " using a heating pad set to ",
+            "type": "text"
+          },
+          {
+            "text": "37°C",
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ]
+          },
+          {
+            "text": " to dilate the tail veins.",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "horizontalRule"
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 3,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Step 2 – Animal Identification",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Verify",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "bulletList",
+        "content": [
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Animal ID",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Body Weight",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Study Group",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Health Status",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "horizontalRule"
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 3,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Step 3 – Dose Calculation",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Dose:",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "2 g/kg body weight",
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Example",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Mouse Weight: ",
+            "type": "text"
+          },
+          {
+            "text": "22 g",
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Required Dose:",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "44 mg glucose",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Injection Volume:",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "220 µL",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "horizontalRule"
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 3,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Step 4 – Injection",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "orderedList",
+        "attrs": {
+          "type": null,
+          "start": 1
+        },
+        "content": [
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Restrain mouse.",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Clean tail using 70% ethanol.",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Insert 29G needle into lateral tail vein.",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Inject slowly over 15–20 seconds.",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Withdraw needle carefully.",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Apply sterile gauze for 10 seconds.",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "horizontalRule"
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 3,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Step 5 – Observation",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Observe animals for",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "bulletList",
+        "content": [
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Bleeding",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Tail swelling",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Normal movement",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Respiratory distress",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Monitor for ",
+            "type": "text"
+          },
+          {
+            "text": "15 minutes",
+            "type": "text",
+            "marks": [
+              {
+                "type": "bold"
+              }
+            ]
+          },
+          {
+            "text": ".",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "horizontalRule"
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 3,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Step 6 – Documentation",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Record",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "bulletList",
+        "content": [
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Injection Time",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Dose",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Animal Weight",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Operator",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Observations",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 1,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Timing",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "timerBlock",
+        "attrs": {
+          "hours": "0",
+          "minutes": "05",
+          "description": "Animal Warming"
+        }
+      },
+      {
+        "type": "timerBlock",
+        "attrs": {
+          "hours": "0",
+          "minutes": "10",
+          "description": "Dose Preparation"
+        }
+      },
+      {
+        "type": "timerBlock",
+        "attrs": {
+          "hours": "0",
+          "minutes": "02",
+          "description": "Injection"
+        }
+      },
+      {
+        "type": "timerBlock",
+        "attrs": {
+          "hours": "0",
+          "minutes": "15",
+          "description": "Observation"
+        }
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 1,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Safety Notes",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "bulletList",
+        "content": [
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Wear gloves and lab coat.",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Dispose needles in sharps container.",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Maintain sterile conditions.",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Never exceed recommended injection volume.",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "horizontalRule"
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 1,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Expected Results",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Successful intravenous administration without",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "bulletList",
+        "content": [
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Leakage",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Hematoma",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Tail necrosis",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "textAlign": null
+                },
+                "content": [
+                  {
+                    "text": "Animal distress",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 1,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Table",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "advancedTableBlock",
+        "attrs": {
+          "title": "Table 1",
+          "isWellPlate": false
+        },
+        "content": [
+          {
+            "type": "table",
+            "content": [
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "align": null,
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "colwidth": [
+                        100
+                      ]
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "textAlign": null
+                        },
+                        "content": [
+                          {
+                            "text": "Time",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "align": null,
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "colwidth": [
+                        100
+                      ]
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "textAlign": null
+                        },
+                        "content": [
+                          {
+                            "text": "Blood Glucose",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "align": null,
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "colwidth": [
+                        100
+                      ]
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "textAlign": null
+                        },
+                        "content": [
+                          {
+                            "text": "0",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "align": null,
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "colwidth": [
+                        100
+                      ]
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "textAlign": null
+                        },
+                        "content": [
+                          {
+                            "text": "105",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "align": null,
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "colwidth": [
+                        100
+                      ]
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "textAlign": null
+                        },
+                        "content": [
+                          {
+                            "text": "15",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "align": null,
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "colwidth": [
+                        100
+                      ]
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "textAlign": null
+                        },
+                        "content": [
+                          {
+                            "text": "142",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "align": null,
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "colwidth": [
+                        100
+                      ]
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "textAlign": null
+                        },
+                        "content": [
+                          {
+                            "text": "30",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "align": null,
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "colwidth": [
+                        100
+                      ]
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "textAlign": null
+                        },
+                        "content": [
+                          {
+                            "text": "138",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "align": null,
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "colwidth": [
+                        100
+                      ]
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "textAlign": null
+                        },
+                        "content": [
+                          {
+                            "text": "60",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "align": null,
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "colwidth": [
+                        100
+                      ]
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "textAlign": null
+                        },
+                        "content": [
+                          {
+                            "text": "120",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 1,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Checklist",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "checkboxBlock",
+        "attrs": {
+          "checked": false
+        },
+        "content": [
+          {
+            "text": "Animal identified",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "checkboxBlock",
+        "attrs": {
+          "checked": false
+        },
+        "content": [
+          {
+            "text": "Dose Calculated",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "checkboxBlock",
+        "attrs": {
+          "checked": false
+        },
+        "content": [
+          {
+            "text": "Reagents prepared",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "checkboxBlock",
+        "attrs": {
+          "checked": false
+        },
+        "content": [
+          {
+            "text": "Injection completed",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "checkboxBlock",
+        "attrs": {
+          "checked": false
+        },
+        "content": [
+          {
+            "text": "Observation Completed",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "checkboxBlock",
+        "attrs": {
+          "checked": false
+        },
+        "content": [
+          {
+            "text": "Data recorded",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        }
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "level": 1,
+          "textAlign": null
+        },
+        "content": [
+          {
+            "text": "Image/PDF Attachment",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        }
+      }
+    ]
+  }
+}
